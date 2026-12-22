@@ -19,3 +19,5 @@ A second life for old iPads, and a way to keep track of projects built with AI. 
 - Low-tech design, useful software, and extending the life of existing devices
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/maximedesmet/)
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J2B52CX076)
