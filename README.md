@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Maxime Desmet.
 
-<!--
-**desmetmaxime/desmetmaxime** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work in digital strategy and social media. Outside of that, I like turning ideas into small, useful products and exploring what AI makes possible.
 
-Here are some ideas to get you started:
+## Currently building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Bento Sync](https://github.com/desmetmaxime/bento-sync-public)
+
+A second life for old iPads, and a way to keep track of projects built with AI. Bento Sync brings decisions, progress, and next actions into a lightweight dashboard designed for Safari on iOS 9.
+
+[![Bento Sync concept illustration](https://raw.githubusercontent.com/desmetmaxime/bento-sync-public/main/assets/demo/bento-sync-ipad-2.png)](https://github.com/desmetmaxime/bento-sync-public)
+
+**[Explore the project](https://github.com/desmetmaxime/bento-sync-public)** · [Share feedback](https://github.com/desmetmaxime/bento-sync-public/issues)
+
+## What I'm exploring
+
+- AI-assisted creative and product workflows
+- Digital strategy and tools that make complex work easier to navigate
+- Low-tech design, useful software, and extending the life of existing devices
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/maximedesmet/)
