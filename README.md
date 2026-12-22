@@ -10,7 +10,7 @@ A second life for old iPads, and a way to keep track of projects built with AI. 
 
 [![Bento Sync concept illustration](https://raw.githubusercontent.com/desmetmaxime/bento-sync-public/main/assets/demo/bento-sync-ipad-2.png)](https://github.com/desmetmaxime/bento-sync-public)
 
-**[Explore the project](https://github.com/desmetmaxime/bento-sync-public)** · [Share feedback](https://github.com/desmetmaxime/bento-sync-public/issues)
+**[Try the demo](https://desmetmaxime.github.io/bento-sync-public/demo/)** · [Explore the project](https://github.com/desmetmaxime/bento-sync-public) · [Share feedback](https://github.com/desmetmaxime/bento-sync-public/issues)
 
 ## What I'm exploring
 
